@@ -3,20 +3,21 @@
 
 Ten candidates were drafted in CANDIDATES.md. The pick inventories the
 tree's concrete grievances (214 ornaments, 900 blinking lights, the star,
-23 days, one watering, the cat Biscuit, kicks from presents) in the tree's
-own first-person voice, then lands the twist in the final words: at 6 a.m.
-it demands to be unwrapped first. The revision added the named cat and the
-blinking lights, and tightened "watered twice" to the pettier "watered
-once". The 6 a.m. timestamp places the complaint on Christmas morning
-itself, as briefed. Writes the single line (at most 200 characters) to
-entry.txt.
+23 days, one watering, the cat Biscuit, bruises from presents) in the
+tree's own first-person voice, then lands the twist in the final words:
+at 6 a.m. it demands to be unwrapped first. The revision added the named
+cat and the blinking lights, tightened "watered twice" to the pettier
+"watered once", dropped "been" for a leaner inventory rhythm, and swapped
+"kicked" for "bruised" so the presents leave a mark. The 6 a.m. timestamp
+places the complaint on Christmas morning itself, as briefed. Writes the
+single line (at most 200 characters) to entry.txt.
 """
 
 import os
 
 LINE = (
     "I've held 214 ornaments, 900 blinking lights and your star for 23 days, "
-    "been watered once, climbed nightly by Biscuit, and kicked by presents "
+    "watered once, climbed nightly by Biscuit, and bruised by presents "
     "— at 6 a.m., unwrap me first."
 )
 
