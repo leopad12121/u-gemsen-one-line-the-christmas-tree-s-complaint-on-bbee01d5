@@ -30,5 +30,6 @@ Original pick:
 
 Revised final (added the cat by name and the blinking lights for
 specificity, tightened "been watered twice" to the pettier "watered once",
-kept the twist last):
-"I've held 214 ornaments, 900 blinking lights and your star for 23 days, been watered once, climbed nightly by Biscuit, and kicked by presents — at 6 a.m., unwrap me first."
+dropped "been" for a leaner inventory rhythm, swapped "kicked" for
+"bruised" so the presents leave a mark, kept the twist last):
+"I've held 214 ornaments, 900 blinking lights and your star for 23 days, watered once, climbed nightly by Biscuit, and bruised by presents — at 6 a.m., unwrap me first."
